@@ -14,27 +14,27 @@ body{
 }
 
 .design{
-    max-width: 350px;
-    border-radius: 10px;
+    max-width: 20rem;
+    border-radius: 0.625rem;
     background-color: white;
     text-align: center;
-    padding: 20px;
+    padding: 1rem;
     box-shadow: 0 30px 40px rgba(0, 0, 0, 0.1);
 }
 
 .design img{
     width: 100%;
-    border-radius: 10px;
-    margin-bottom: 20px;
+    border-radius: 0.625rem;
+    margin-bottom: 1.25rem;
 }
 
 h1{
-    font-size: 24px;
-    margin-bottom: 20px;
+    font-size: 1.5rem;
+    margin-bottom: 1.25rem;
     color: #1f314f;
 }
 
 p{
-    font-size: 16px;
+    font-size: 1rem;
     color: #7b879d;
 }
