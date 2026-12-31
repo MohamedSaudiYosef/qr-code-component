@@ -15,7 +15,7 @@ body{
 
 .design{
     max-width: 20rem;
-    border-radius: 0.625rem;
+    border-radius: 1rem;
     background-color: white;
     text-align: center;
     padding: 1rem;
@@ -23,7 +23,7 @@ body{
 }
 
 .design img{
-    width: 90%;
+    width: 100%;
     border-radius: 0.625rem;
     margin-bottom: 1.25rem;
 }
@@ -37,4 +37,5 @@ h1{
 p{
     font-size: 1rem;
     color: #7b879d;
+    margin-bottom: 1.25rem;
 }
